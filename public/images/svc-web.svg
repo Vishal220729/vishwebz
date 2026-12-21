@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="'DM Sans','Segoe UI',system-ui,-apple-system,sans-serif">
+<defs>
+  
+    <filter id="sw-sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#0B0E26" flood-opacity="0.28"/>
+    </filter>
+    <filter id="sw-shsm" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0B0E26" flood-opacity="0.18"/>
+    </filter>
+    <filter id="sw-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+    <filter id="sw-blursm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    
+  <linearGradient id="sw-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0E122C"/>
+    <stop offset="55%" stop-color="#1B1F4B"/>
+    <stop offset="100%" stop-color="#2840C4"/>
+  </linearGradient>
+  <linearGradient id="sw-area" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#3D5AFE" stop-opacity="0.5"/>
+    <stop offset="100%" stop-color="#3D5AFE" stop-opacity="0.02"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="640" fill="url(#sw-bg)"/>
+<circle cx="670" cy="120" r="220" fill="#3D5AFE" opacity="0.24" filter="url(#sw-blur)"/>
+<circle cx="120" cy="540" r="190" fill="#FF6B4A" opacity="0.22" filter="url(#sw-blur)"/>
+
+<!-- Main Browser Window -->
+<g filter="url(#sw-sh)">
+  <rect x="64" y="88" width="672" height="444" rx="20" fill="#F7F8FC"/>
+  <rect x="64" y="88" width="672" height="46" rx="20" fill="#E6E9F5"/>
+  <rect x="64" y="114" width="672" height="20" fill="#E6E9F5"/>
+  <circle cx="94" cy="111" r="6.5" fill="#FF6B4A"/>
+  <circle cx="116" cy="111" r="6.5" fill="#FFC83D"/>
+  <circle cx="138" cy="111" r="6.5" fill="#2EC4B6"/>
+  <rect x="210" y="99" width="320" height="24" rx="12" fill="#fff"/>
+  <text x="370" y="115" font-size="11" font-weight="600" fill="#6D7496" text-anchor="middle">app.vishwebz.com/dashboard</text>
+
+  <!-- Sidebar -->
+  <rect x="64" y="134" width="146" height="398" rx="0" fill="#1B1F4B"/>
+  <rect x="64" y="510" width="146" height="22" rx="20" fill="#1B1F4B"/>
+  <rect x="84" y="158" width="106" height="30" rx="10" fill="#3D5AFE"/>
+  <text x="106" y="177" font-size="11.5" font-weight="700" fill="#fff">Overview</text>
+  <rect x="84" y="204" width="84" height="10" rx="5" fill="rgba(255,255,255,0.32)"/>
+  <rect x="84" y="230" width="96" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+  <rect x="84" y="256" width="76" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+  <rect x="84" y="282" width="92" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+  <rect x="84" y="458" width="106" height="52" rx="12" fill="rgba(255,255,255,0.08)"/>
+  <text x="98" y="480" font-size="10" font-weight="700" fill="#2EC4B6">99.98% Uptime</text>
+  <text x="98" y="497" font-size="9" fill="#B2BAE2">Cloud Auto-scale</text>
+
+  <!-- Main area -->
+  <text x="234" y="176" font-size="18" font-weight="800" fill="#12142B" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">Executive Analytics</text>
+  <rect x="606" y="156" width="106" height="28" rx="14" fill="#12142B"/>
+  <text x="659" y="174" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">Export CSV</text>
+
+  <!-- 3 KPI cards -->
+  <rect x="234" y="200" width="148" height="86" rx="14" fill="#fff" stroke="#E4E7F4"/>
+  <text x="252" y="224" font-size="10.5" font-weight="600" fill="#6E7597">Active Users</text>
+  <text x="252" y="256" font-size="25" font-weight="800" fill="#12142B" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">48.6k</text>
+  <text x="330" y="256" font-size="11" font-weight="700" fill="#16A34A">↑ 22%</text>
+
+  <rect x="398" y="200" width="148" height="86" rx="14" fill="#fff" stroke="#E4E7F4"/>
+  <text x="416" y="224" font-size="10.5" font-weight="600" fill="#6E7597">Revenue</text>
+  <text x="416" y="256" font-size="25" font-weight="800" fill="#3D5AFE" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">$192k</text>
+  <text x="498" y="256" font-size="11" font-weight="700" fill="#16A34A">↑ 38%</text>
+
+  <rect x="562" y="200" width="150" height="86" rx="14" fill="#fff" stroke="#E4E7F4"/>
+  <text x="580" y="224" font-size="10.5" font-weight="600" fill="#6E7597">Load Speed</text>
+  <text x="580" y="256" font-size="25" font-weight="800" fill="#FF6B4A" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">0.4s</text>
+  <text x="646" y="256" font-size="11" font-weight="700" fill="#16A34A">Core Web</text>
+
+  <!-- Chart card -->
+  <rect x="234" y="302" width="322" height="206" rx="14" fill="#fff" stroke="#E4E7F4"/>
+  <text x="252" y="328" font-size="12.5" font-weight="800" fill="#12142B">Monthly Growth</text>
+  <line x1="252" y1="364" x2="538" y2="364" stroke="#F0F2FA"/>
+  <line x1="252" y1="408" x2="538" y2="408" stroke="#F0F2FA"/>
+  <line x1="252" y1="452" x2="538" y2="452" stroke="#F0F2FA"/>
+  <path d="M252 468 C292 460 318 416 356 426 C394 436 422 368 462 380 C492 388 512 344 538 348 L538 486 L252 486 Z" fill="url(#sw-area)"/>
+  <path d="M252 468 C292 460 318 416 356 426 C394 436 422 368 462 380 C492 388 512 344 538 348" fill="none" stroke="#3D5AFE" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="462" cy="380" r="6" fill="#fff" stroke="#3D5AFE" stroke-width="3"/>
+  <circle cx="538" cy="348" r="7" fill="#FF6B4A"/>
+
+  <!-- Donut / Stack card -->
+  <rect x="572" y="302" width="140" height="206" rx="14" fill="#fff" stroke="#E4E7F4"/>
+  <text x="590" y="328" font-size="12.5" font-weight="800" fill="#12142B">Channels</text>
+  <circle cx="642" cy="404" r="44" fill="none" stroke="#E6E9F5" stroke-width="14"/>
+  <circle cx="642" cy="404" r="44" fill="none" stroke="#3D5AFE" stroke-width="14" stroke-dasharray="160 120" transform="rotate(-90 642 404)"/>
+  <circle cx="642" cy="404" r="44" fill="none" stroke="#FF6B4A" stroke-width="14" stroke-dasharray="72 210" stroke-dashoffset="-160" transform="rotate(-90 642 404)"/>
+  <circle cx="642" cy="404" r="44" fill="none" stroke="#2EC4B6" stroke-width="14" stroke-dasharray="44 240" stroke-dashoffset="-232" transform="rotate(-90 642 404)"/>
+  <text x="642" y="409" font-size="15" font-weight="800" fill="#12142B" text-anchor="middle" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">3x</text>
+  <rect x="590" y="468" width="104" height="8" rx="4" fill="#E6E9F5"/>
+  <rect x="590" y="468" width="66" height="8" rx="4" fill="#3D5AFE"/>
+  <rect x="590" y="484" width="104" height="8" rx="4" fill="#E6E9F5"/>
+  <rect x="590" y="484" width="44" height="8" rx="4" fill="#FF6B4A"/>
+</g>
+
+<!-- Floating Lighthouse badge -->
+<g filter="url(#sw-sh)">
+  <rect x="526" y="48" width="214" height="58" rx="29" fill="#12142B" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <circle cx="556" cy="77" r="18" fill="#2EC4B6"/>
+  <text x="556" y="82" font-size="12" font-weight="800" fill="#12142B" text-anchor="middle">99</text>
+  <text x="584" y="74" font-size="12" font-weight="800" fill="#fff">Performance Score</text>
+  <text x="584" y="90" font-size="9.5" fill="#AEB6DF">Next.js · Node · Postgres</text>
+</g>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="'DM Sans','Segoe UI',system-ui,-apple-system,sans-serif">
+<defs>
+  
+    <filter id="wse-sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#0B0E26" flood-opacity="0.28"/>
+    </filter>
+    <filter id="wse-shsm" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0B0E26" flood-opacity="0.18"/>
+    </filter>
+    <filter id="wse-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+    <filter id="wse-blursm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    
+  <linearGradient id="wse-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#13173A"/>
+    <stop offset="100%" stop-color="#3048E0"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="600" fill="url(#wse-bg)"/>
+<circle cx="680" cy="110" r="200" fill="#FF6B4A" opacity="0.28" filter="url(#wse-blur)"/>
+<circle cx="100" cy="510" r="170" fill="#fff" opacity="0.1" filter="url(#wse-blur)"/>
+<circle cx="720" cy="520" r="160" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" stroke-dasharray="6 10"/>
+
+    <g filter="url(#wse-sh)">
+      <rect x="60" y="80" width="540" height="370" rx="18" fill="#F7F8FC"/>
+      <rect x="60" y="80" width="540" height="38" rx="18" fill="#E6E9F5"/>
+      <rect x="60" y="100" width="540" height="18" fill="#E6E9F5"/>
+      <circle cx="84" cy="99" r="5.5" fill="#FF6B4A"/>
+      <circle cx="102" cy="99" r="5.5" fill="#FFC83D"/>
+      <circle cx="120" cy="99" r="5.5" fill="#2EC4B6"/>
+      <rect x="160" y="90" width="240" height="18" rx="9" fill="#fff"/>
+      <rect x="82" y="136" width="496" height="118" rx="14" fill="#FF6B4A"/>
+      <circle cx="486" cy="195" r="46" fill="rgba(255,255,255,0.18)"/>
+      <text x="110" y="176" font-size="22" font-weight="800" fill="#fff">ShopEase Mall</text>
+      <text x="110" y="198" font-size="11.5" fill="rgba(255,255,255,0.9)">Multi-vendor storefront &amp; payouts</text>
+      <rect x="110" y="212" width="96" height="26" rx="13" fill="#fff"/>
+      <text x="158" y="229" font-size="10.5" font-weight="800" fill="#12142B" text-anchor="middle">Shop Now</text>
+      <!-- Product cards -->
+      <rect x="82" y="274" width="114" height="154" rx="12" fill="#fff" stroke="#E6E9F5"/>
+      <rect x="92" y="284" width="94" height="82" rx="8" fill="#DFE5FF"/>
+      <rect x="92" y="378" width="72" height="8" rx="4" fill="#12142B"/>
+      <text x="92" y="408" font-size="12" font-weight="800" fill="#FF6B4A">₹1,299</text>
+
+      <rect x="209" y="274" width="114" height="154" rx="12" fill="#fff" stroke="#E6E9F5"/>
+      <rect x="219" y="284" width="94" height="82" rx="8" fill="#FFE6DE"/>
+      <rect x="219" y="378" width="78" height="8" rx="4" fill="#12142B"/>
+      <text x="219" y="408" font-size="12" font-weight="800" fill="#FF6B4A">₹2,499</text>
+
+      <rect x="336" y="274" width="114" height="154" rx="12" fill="#fff" stroke="#E6E9F5"/>
+      <rect x="346" y="284" width="94" height="82" rx="8" fill="#DEF7F4"/>
+      <rect x="346" y="378" width="66" height="8" rx="4" fill="#12142B"/>
+      <text x="346" y="408" font-size="12" font-weight="800" fill="#FF6B4A">₹899</text>
+
+      <rect x="463" y="274" width="114" height="154" rx="12" fill="#fff" stroke="#E6E9F5"/>
+      <rect x="473" y="284" width="94" height="82" rx="8" fill="#FFF3CC"/>
+      <rect x="473" y="378" width="74" height="8" rx="4" fill="#12142B"/>
+      <text x="473" y="408" font-size="12" font-weight="800" fill="#FF6B4A">₹1,799</text>
+    </g>
+    <g filter="url(#wse-sh)">
+      <rect x="524" y="216" width="208" height="332" rx="30" fill="#0C0F24" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+      <rect x="532" y="224" width="192" height="316" rx="24" fill="#fff"/>
+      <rect x="596" y="232" width="64" height="9" rx="4.5" fill="#0C0F24"/>
+      <text x="550" y="266" font-size="13" font-weight="800" fill="#12142B">My Cart (3)</text>
+      <rect x="548" y="282" width="160" height="58" rx="12" fill="#F7F8FC"/>
+      <rect x="556" y="290" width="42" height="42" rx="8" fill="#DFE5FF"/>
+      <rect x="608" y="298" width="82" height="8" rx="4" fill="#12142B"/>
+      <text x="608" y="324" font-size="10.5" font-weight="700" fill="#3D5AFE">₹1,299</text>
+      <rect x="548" y="350" width="160" height="58" rx="12" fill="#F7F8FC"/>
+      <rect x="556" y="358" width="42" height="42" rx="8" fill="#FFE6DE"/>
+      <rect x="608" y="366" width="76" height="8" rx="4" fill="#12142B"/>
+      <text x="608" y="392" font-size="10.5" font-weight="700" fill="#3D5AFE">₹2,499</text>
+      <rect x="548" y="434" width="160" height="44" rx="22" fill="#12142B"/>
+      <text x="628" y="460" font-size="11.5" font-weight="800" fill="#fff" text-anchor="middle">Pay ₹3,798 →</text>
+      <text x="628" y="510" font-size="11" font-weight="800" fill="#16A34A" text-anchor="middle">Sales +38% Q1</text>
+    </g>
+    
+</svg>

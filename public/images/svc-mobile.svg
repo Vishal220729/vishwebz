@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="'DM Sans','Segoe UI',system-ui,-apple-system,sans-serif">
+<defs>
+  
+    <filter id="sm-sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#0B0E26" flood-opacity="0.28"/>
+    </filter>
+    <filter id="sm-shsm" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0B0E26" flood-opacity="0.18"/>
+    </filter>
+    <filter id="sm-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+    <filter id="sm-blursm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    
+  <linearGradient id="sm-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#191F54"/>
+    <stop offset="50%" stop-color="#2D46E6"/>
+    <stop offset="100%" stop-color="#121536"/>
+  </linearGradient>
+  <radialGradient id="sm-glow" cx="50%" cy="48%" r="48%">
+    <stop offset="0%" stop-color="#8FA4FF" stop-opacity="0.45"/>
+    <stop offset="100%" stop-color="#8FA4FF" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="sm-card1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#FF7F61"/>
+    <stop offset="100%" stop-color="#FF4D2E"/>
+  </linearGradient>
+  <linearGradient id="sm-card2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#3D5AFE"/>
+    <stop offset="100%" stop-color="#1B1F4B"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="640" fill="url(#sm-bg)"/>
+<rect width="800" height="640" fill="url(#sm-glow)"/>
+<!-- Orbit rings -->
+<circle cx="400" cy="320" r="245" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" stroke-dasharray="8 10"/>
+<circle cx="400" cy="320" r="320" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5"/>
+
+<!-- Left tilted phone -->
+<g transform="rotate(-8 286 330)" filter="url(#sm-sh)">
+  <rect x="166" y="76" width="240" height="492" rx="38" fill="#0B0E24" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+  <rect x="176" y="86" width="220" height="472" rx="30" fill="#F7F8FC"/>
+  <rect x="252" y="96" width="68" height="14" rx="7" fill="#0B0E24"/>
+  <text x="196" y="138" font-size="14" font-weight="800" fill="#12142B" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">Daily Goals</text>
+  <text x="196" y="154" font-size="10" fill="#6F7699">Synced 2 min ago</text>
+  <!-- Ring progress -->
+  <circle cx="286" cy="242" r="56" fill="none" stroke="#E6E9F5" stroke-width="14"/>
+  <circle cx="286" cy="242" r="56" fill="none" stroke="#FF6B4A" stroke-width="14" stroke-dasharray="265 95" stroke-linecap="round" transform="rotate(-90 286 242)"/>
+  <circle cx="286" cy="242" r="38" fill="none" stroke="#E6E9F5" stroke-width="10"/>
+  <circle cx="286" cy="242" r="38" fill="none" stroke="#3D5AFE" stroke-width="10" stroke-dasharray="185 65" stroke-linecap="round" transform="rotate(-90 286 242)"/>
+  <text x="286" y="248" font-size="19" font-weight="800" fill="#12142B" text-anchor="middle" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">82%</text>
+  <!-- Activity cards -->
+  <rect x="196" y="326" width="180" height="52" rx="14" fill="#fff" stroke="#E6E9F5"/>
+  <circle cx="222" cy="352" r="14" fill="#FFE8E2"/>
+  <circle cx="222" cy="352" r="6" fill="#FF6B4A"/>
+  <rect x="246" y="343" width="96" height="8" rx="4" fill="#12142B"/>
+  <rect x="246" y="357" width="60" height="6" rx="3" fill="#9AA1C2"/>
+
+  <rect x="196" y="388" width="180" height="52" rx="14" fill="#fff" stroke="#E6E9F5"/>
+  <circle cx="222" cy="414" r="14" fill="#E3E8FF"/>
+  <circle cx="222" cy="414" r="6" fill="#3D5AFE"/>
+  <rect x="246" y="405" width="84" height="8" rx="4" fill="#12142B"/>
+  <rect x="246" y="419" width="70" height="6" rx="3" fill="#9AA1C2"/>
+
+  <rect x="196" y="450" width="180" height="52" rx="14" fill="#fff" stroke="#E6E9F5"/>
+  <circle cx="222" cy="476" r="14" fill="#DEF7F4"/>
+  <circle cx="222" cy="476" r="6" fill="#2EC4B6"/>
+  <rect x="246" y="467" width="102" height="8" rx="4" fill="#12142B"/>
+  <rect x="246" y="481" width="52" height="6" rx="3" fill="#9AA1C2"/>
+  <!-- Tab bar -->
+  <rect x="234" y="538" width="104" height="5" rx="2.5" fill="#12142B" opacity="0.22"/>
+</g>
+
+<!-- Right forward phone -->
+<g transform="rotate(6 510 340)" filter="url(#sm-sh)">
+  <rect x="394" y="102" width="234" height="476" rx="38" fill="#0B0E24" stroke="rgba(255,255,255,0.34)" stroke-width="2"/>
+  <rect x="404" y="112" width="214" height="456" rx="30" fill="#121536"/>
+  <rect x="478" y="122" width="66" height="14" rx="7" fill="#000"/>
+  <text x="424" y="164" font-size="11" fill="#A6AFE0">Good morning</text>
+  <text x="424" y="186" font-size="18" font-weight="800" fill="#fff" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">Orders &amp; Pay</text>
+  <!-- Hero card -->
+  <rect x="422" y="204" width="178" height="106" rx="18" fill="url(#sm-card1)"/>
+  <text x="440" y="232" font-size="10" font-weight="600" fill="rgba(255,255,255,0.82)">Monthly Revenue</text>
+  <text x="440" y="264" font-size="25" font-weight="800" fill="#fff" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">₹4.82L</text>
+  <rect x="440" y="276" width="68" height="20" rx="10" fill="rgba(255,255,255,0.22)"/>
+  <text x="474" y="290" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">+34.2%</text>
+  <!-- Grid mini tiles -->
+  <rect x="422" y="326" width="84" height="90" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="446" cy="352" r="12" fill="#3D5AFE"/>
+  <text x="436" y="388" font-size="16" font-weight="800" fill="#fff" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">1.2k</text>
+  <text x="436" y="404" font-size="9.5" fill="#9FA8DC">Orders</text>
+
+  <rect x="516" y="326" width="84" height="90" rx="16" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.12)"/>
+  <circle cx="540" cy="352" r="12" fill="#2EC4B6"/>
+  <text x="530" y="388" font-size="16" font-weight="800" fill="#fff" font-family="'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,sans-serif">4.9★</text>
+  <text x="530" y="404" font-size="9.5" fill="#9FA8DC">App rating</text>
+
+  <!-- CTA button -->
+  <rect x="422" y="432" width="178" height="46" rx="23" fill="#fff"/>
+  <text x="511" y="460" font-size="12.5" font-weight="800" fill="#12142B" text-anchor="middle">Track live delivery</text>
+  <!-- Mini bar chart -->
+  <g transform="translate(432 496)">
+    <rect x="0" y="22" width="12" height="16" rx="6" fill="#3D5AFE" opacity="0.55"/><rect x="23" y="14" width="12" height="24" rx="6" fill="#3D5AFE" opacity="0.55"/><rect x="46" y="20" width="12" height="18" rx="6" fill="#3D5AFE" opacity="0.55"/><rect x="69" y="8" width="12" height="30" rx="6" fill="#3D5AFE" opacity="0.55"/><rect x="92" y="16" width="12" height="22" rx="6" fill="#3D5AFE" opacity="0.55"/><rect x="115" y="0" width="12" height="38" rx="6" fill="#FF6B4A" opacity="1"/><rect x="138" y="10" width="12" height="28" rx="6" fill="#3D5AFE" opacity="1"/>
+  </g>
+</g>
+
+<!-- Floating badges -->
+<g filter="url(#sm-sh)">
+  <rect x="52" y="436" width="194" height="58" rx="29" fill="rgba(255,255,255,0.96)"/>
+  <circle cx="82" cy="465" r="18" fill="#2EC4B6"/>
+  <path d="M75 465 L80 470 L90 460" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="110" y="462" font-size="12" font-weight="800" fill="#12142B">Push alert sent</text>
+  <text x="110" y="477" font-size="10" fill="#6D7496">iOS &amp; Android instant</text>
+</g>
+
+<g filter="url(#sm-sh)">
+  <rect x="556" y="76" width="188" height="56" rx="28" fill="rgba(255,255,255,0.96)"/>
+  <circle cx="585" cy="104" r="17" fill="#FF6B4A"/>
+  <text x="585" y="109" font-size="14" font-weight="800" fill="#fff" text-anchor="middle">★</text>
+  <text x="612" y="101" font-size="12" font-weight="800" fill="#12142B">4.9 App Store</text>
+  <text x="612" y="116" font-size="10" fill="#6D7496">Flutter · Swift · Kotlin</text>
+</g>
+</svg>

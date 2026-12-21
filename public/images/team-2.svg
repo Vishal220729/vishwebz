@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs>
+  <linearGradient id="t2-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#E6F5F3"/>
+    <stop offset="100%" stop-color="#F1F5FF"/>
+  </linearGradient>
+  <radialGradient id="t2-skin" cx="42%" cy="34%" r="65%">
+    <stop offset="0%" stop-color="#E5B084"/>
+    <stop offset="100%" stop-color="#C88E62"/>
+  </radialGradient>
+  <linearGradient id="t2-shirt" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#23306E"/>
+    <stop offset="100%" stop-color="#0E1126"/>
+  </linearGradient>
+</defs>
+<rect width="400" height="400" fill="url(#t2-bg)"/>
+<circle cx="310" cy="84" r="110" fill="#2EC4B6" opacity="0.18"/>
+<circle cx="80" cy="340" r="120" fill="#fff" opacity="0.24"/>
+<circle cx="200" cy="200" r="168" fill="none" stroke="rgba(27,31,75,0.08)" stroke-width="2" stroke-dasharray="6 10"/>
+
+
+        <path d="M114 210 Q104 92 200 84 Q296 92 286 210 L294 316 Q256 296 240 248 Q200 220 160 248 Q144 296 106 316 Z" fill="#1B1726"/>
+        
+
+<!-- Shoulders / Jacket -->
+<path d="M46 410 Q48 294 200 288 Q352 294 354 410 Z" fill="url(#t2-shirt)"/>
+
+        <path d="M170 296 L200 364 L230 296 Z" fill="#fff"/>
+        <path d="M148 296 L186 400 L110 400 Z" fill="#2EC4B6" opacity="0.24"/>
+        
+
+<!-- Neck -->
+<rect x="174" y="242" width="52" height="66" rx="22" fill="#C88E62"/>
+<path d="M174 252 Q200 278 226 252 L226 270 Q200 294 174 270 Z" fill="#000" opacity="0.1"/>
+
+<!-- Ears -->
+<ellipse cx="128" cy="196" rx="14" ry="20" fill="#C88E62"/>
+<ellipse cx="272" cy="196" rx="14" ry="20" fill="#C88E62"/>
+
+<!-- Head -->
+<ellipse cx="200" cy="192" rx="72" ry="82" fill="url(#t2-skin)"/>
+
+<!-- Subtle cheek warmth -->
+<ellipse cx="158" cy="212" rx="15" ry="9" fill="#FF6B4A" opacity="0.15"/>
+<ellipse cx="242" cy="212" rx="15" ry="9" fill="#FF6B4A" opacity="0.15"/>
+
+<!-- Hair front -->
+
+        <path d="M126 178 Q128 96 204 96 Q274 96 274 176 Q244 134 202 132 Q158 134 126 178 Z" fill="#1B1726"/>
+        <path d="M142 126 Q180 104 226 112" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="5" stroke-linecap="round"/>
+        
+
+<!-- Eyebrows -->
+<path d="M156 170 Q171 163 185 169" fill="none" stroke="#1B1726" stroke-width="5" stroke-linecap="round"/>
+<path d="M215 169 Q229 163 244 170" fill="none" stroke="#1B1726" stroke-width="5" stroke-linecap="round"/>
+
+<!-- Eyes -->
+<circle cx="171" cy="191" r="6.5" fill="#12142B"/>
+<circle cx="229" cy="191" r="6.5" fill="#12142B"/>
+<circle cx="173.5" cy="188.5" r="2.2" fill="#fff"/>
+<circle cx="231.5" cy="188.5" r="2.2" fill="#fff"/>
+
+<!-- Nose -->
+<path d="M200 194 Q207 210 198 214 Q193 215 190 212" fill="none" stroke="#8F5C3E" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+
+<!-- Warm Smile -->
+<path d="M178 232 Q200 250 222 232" fill="none" stroke="#7A3628" stroke-width="4.5" stroke-linecap="round"/>
+<path d="M182 234 Q200 245 218 234" fill="#fff" opacity="0.85"/>
+
+
+</svg>

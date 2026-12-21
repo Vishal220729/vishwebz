@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<meta content="#1B1F4B" name="theme-color"/>
+<title>vishwebz | Mobile apps, web apps, AI &amp; UI/UX</title>
+<meta content="vishwebz builds mobile apps, web apps, AI automation and UI/UX design for growing businesses." name="description"/>
+<meta content="vishwebz | Mobile apps, web apps, AI &amp; UI/UX" property="og:title"/>
+<meta content="vishwebz builds mobile apps, web apps, AI automation and UI/UX design for growing businesses." property="og:description"/>
+<meta content="images/og-image.svg" property="og:image"/>
+<meta content="website" property="og:type"/>
+<link href="images/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="/src/style.css" rel="stylesheet"/>
+</head>
+<body class="intro-active">
+<script>
+(function(){
+  try {
+    var fromInternal = sessionStorage.getItem('vz_skip_intro') === '1';
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (fromInternal || reduced) {
+      document.body.classList.remove('intro-active');
+      document.documentElement.classList.add('no-intro');
+    }
+    sessionStorage.removeItem('vz_skip_intro');
+  } catch (e) {}
+})();
+</script>
+<div id="root"></div>
+<script type="module" src="/src/index.main.jsx"></script>
+</body>
+</html>

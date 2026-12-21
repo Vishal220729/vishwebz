@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="'DM Sans','Segoe UI',system-ui,-apple-system,sans-serif">
+<defs>
+  
+    <filter id="wdn-sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#0B0E26" flood-opacity="0.28"/>
+    </filter>
+    <filter id="wdn-shsm" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0B0E26" flood-opacity="0.18"/>
+    </filter>
+    <filter id="wdn-blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+    <filter id="wdn-blursm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    
+  <linearGradient id="wdn-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#12142B"/>
+    <stop offset="100%" stop-color="#3D5AFE"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="600" fill="url(#wdn-bg)"/>
+<circle cx="680" cy="110" r="200" fill="#FF6B4A" opacity="0.28" filter="url(#wdn-blur)"/>
+<circle cx="100" cy="510" r="170" fill="#fff" opacity="0.1" filter="url(#wdn-blur)"/>
+<circle cx="720" cy="520" r="160" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" stroke-dasharray="6 10"/>
+
+    <g filter="url(#wdn-sh)">
+      <rect x="86" y="76" width="440" height="448" rx="26" fill="#E8EEFA"/>
+      <!-- City map grid -->
+      <path d="M86 190 L526 190 M86 310 L526 310 M86 430 L526 430 M200 76 L200 524 M340 76 L340 524 M450 76 L450 524" stroke="#fff" stroke-width="14"/>
+      <path d="M120 120 Q240 240 310 260 T470 430" fill="none" stroke="#3D5AFE" stroke-width="9" stroke-linecap="round"/>
+      <path d="M120 120 Q240 240 310 260 T470 430" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 10"/>
+      <!-- Start pin -->
+      <circle cx="120" cy="120" r="14" fill="#1B1F4B" stroke="#fff" stroke-width="4"/>
+      <!-- Courier pin -->
+      <circle cx="310" cy="260" r="24" fill="rgba(255,107,74,0.28)"/>
+      <circle cx="310" cy="260" r="14" fill="#FF6B4A" stroke="#fff" stroke-width="4"/>
+      <!-- End pin -->
+      <circle cx="470" cy="430" r="14" fill="#2EC4B6" stroke="#fff" stroke-width="4"/>
+      <!-- Top pill -->
+      <rect x="116" y="106" width="180" height="42" rx="21" fill="#12142B"/>
+      <text x="206" y="132" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">DeliverNow Live</text>
+      <!-- Bottom driver card -->
+      <rect x="116" y="416" width="380" height="82" rx="20" fill="#fff"/>
+      <circle cx="158" cy="457" r="22" fill="#3D5AFE"/>
+      <text x="158" y="463" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">RK</text>
+      <text x="194" y="451" font-size="13" font-weight="800" fill="#12142B">Ramesh K.</text>
+      <text x="194" y="470" font-size="10.5" fill="#6B7296">2.1 km away · Electric Van</text>
+      <rect x="376" y="438" width="102" height="38" rx="19" fill="#FF6B4A"/>
+      <text x="427" y="462" font-size="12" font-weight="800" fill="#fff" text-anchor="middle">ETA 14m</text>
+    </g>
+    <g filter="url(#wdn-sh)">
+      <rect x="548" y="140" width="180" height="320" rx="28" fill="#0B0E24" stroke="rgba(255,255,255,0.28)" stroke-width="2"/>
+      <rect x="556" y="148" width="164" height="304" rx="22" fill="#1B1F4B"/>
+      <text x="638" y="196" font-size="11" fill="#9AA4DB" text-anchor="middle">Avg. Delivery</text>
+      <text x="638" y="242" font-size="34" font-weight="800" fill="#fff" text-anchor="middle">-18%</text>
+      <text x="638" y="264" font-size="10.5" fill="#2EC4B6" text-anchor="middle">Faster dispatch</text>
+      <rect x="576" y="294" width="124" height="44" rx="12" fill="rgba(255,255,255,0.1)"/>
+      <text x="638" y="320" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">3 Apps Synced</text>
+      <rect x="576" y="352" width="124" height="44" rx="12" fill="#FF6B4A"/>
+      <text x="638" y="378" font-size="11" font-weight="800" fill="#fff" text-anchor="middle">Live GPS Alerts</text>
+    </g>
+    
+</svg>
